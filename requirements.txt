@@ -1,0 +1,7 @@
+# 书中代码的运行环境。升级版本后先运行 python scripts/check_book.py --update，
+# 再逐条核对输出的变化。
+sympy==1.14.0
+numpy==2.3.5
+scipy==1.16.3
+matplotlib==3.10.6
+pytest==8.4.2
