@@ -24,9 +24,9 @@
 
 ## 其他数学软件
 
-正如前言所说，Mathematica、MATLAB、Maple 等数学软件的语法往往是相通的。学会了 SymPy，再学它们会容易得多。
+Mathematica、MATLAB、Maple 等数学软件的具体写法各不相同，但处理问题的思路是相通的。学会了 SymPy，再学它们会容易得多。
 
 * Cliff Hastings, Kelvin Mischo, Michael Morrison 著, Wolfram 传媒汉化小组 译. Mathematica 实用编程指南. 科学出版社, 2018。由 Wolfram 公司的人员编写，适合初次接触 Mathematica 的读者。
-* 温正. MATLAB 科学计算. 清华大学出版社, 2017（第 2 版，2023）。适合以数值计算为主的理工科读者。
+* 温正. MATLAB 科学计算（第 2 版）. 清华大学出版社, 2023。适合以数值计算为主的理工科读者。
 * 何青, 王丽芬. Maple 教程. 科学出版社, 2006。适合想系统学习 Maple 的读者。
 * 吴珞, 徐俊林. 用 Maple 学大学数学. 机械工业出版社, 2014。用 Maple 讲解微积分、线性代数和数理统计，内容与本书相近，适合想比较两种软件的读者。
