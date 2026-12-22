@@ -38,7 +38,7 @@
     * [4.7 偏导数](Chapter4/4.7-Partial_Derivative.md)
     * [4.8 重积分](Chapter4/4.8-Multiple_Integral.md)
 * [第五章：线性代数](Chapter5/5.0-Linear_Algebra.md)
-    * [5.1 矩阵与多项式](Chapter5/5.1-Multinomial_and_Quadratic_Forms.md)
+    * [5.1 矩阵与行列式](Chapter5/5.1-Multinomial_and_Quadratic_Forms.md)
     * [5.2 线性方程与二次型](Chapter5/5.2-Linear_Equations_and_Quadratic_Forms.md)
 * [第六章：概率论与统计学](Chapter6/6.0-Probability_and_Statistics.md)
     * [6.1 概率论与统计学基本表达式](Chapter6/6.1-Basic_Expression.md)
