@@ -1,0 +1,11 @@
+{
+  "summary": "SUMMARY.md",
+  "min_han": 120,
+  "min_han_index": 15,
+  "index_pages": [
+    "Chapter1/1.0-Prelimary.md", "Chapter2/2.0-Prelimary_for_SymPy.md", "Chapter3/3.0-SymPy_Foundation.md",
+    "Chapter4/4.0-Calculus.md", "Chapter5/5.0-Linear_Algebra.md", "Chapter6/6.0-Probability_and_Statistics.md",
+    "Chapter7/7.0-Partial_Differential_Equation.md", "Appendix/B-Expended_Reading.md"
+  ],
+  "not_in_summary": ["CONTRIBUTING.md"]
+}
